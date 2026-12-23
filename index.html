@@ -34,7 +34,7 @@ li::marker{color:#C6F24E;font-weight:600}
 <div class="top"><img src="icon.png" alt=""><h1>Fuelnotch</h1></div>
 <p>A food diary for calories, macros, water and weight. It’s free, and still being tested.</p>
 <p><b>For adults (18 or over) with an Android phone.</b> It doesn’t work on iPhone yet.</p>
-<a class="install" id="install" href="https://github.com/jamesyoutube0600-ai/fuelnotch-app/releases/download/v1.4.0/application-12fdd4f8-7a05-4e23-8b10-3d6743b2f23c.apk">Install <span id="version"></span></a>
+<a class="install" id="install" href="https://github.com/jamesyoutube0600-ai/fuelnotch-app/releases/download/v1.4.0/application-12fdd4f8-7a05-4e23-8b10-3d6743b2f23c.apk">Install 1.4.0</a>
 <p id="started" class="note" role="status" hidden><b>The download should have started.</b> It’s 125 MB, so give it a few minutes. The screen may only flash. Swipe down from the top of your phone to see it, or look in <b>Downloads</b>. If nothing is there, open this page in <b>Chrome</b> and press Install again.</p>
 <p class="small">Open this page in <b>Chrome</b> on the phone you want it on. If you already have Fuelnotch, this updates it.</p>
 
@@ -63,10 +63,6 @@ li::marker{color:#C6F24E;font-weight:600}
 </main>
 <script>
 document.getElementById('install').addEventListener('click', () => { document.getElementById('started').hidden = false; });
-fetch('version.json').then(r => r.json()).then(v => {
-  document.getElementById('version').textContent = v.version;
-  document.getElementById('install').href = v.file;
-}).catch(() => {});
 </script>
 </body>
 </html>
