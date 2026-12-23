@@ -32,13 +32,13 @@ li::marker{color:#C6F24E;font-weight:600}
 <div class="top"><img src="icon.png" alt=""><h1>Fuelnotch</h1></div>
 <p>A food diary for calories, macros, water and weight. It’s free, and still being tested.</p>
 <p><b>For adults (18 or over) with an Android phone.</b> It doesn’t work on iPhone yet.</p>
-<a class="install" href="https://github.com/jamesyoutube0600-ai/fuelnotch-app/releases/latest/download/fuelnotch.apk">Install <span id="version"></span></a>
+<a class="install" id="install" href="https://github.com/jamesyoutube0600-ai/fuelnotch-app/releases/download/v1.4.0/application-12fdd4f8-7a05-4e23-8b10-3d6743b2f23c.apk">Install <span id="version"></span></a>
 <p class="small">Open this page on the phone you want it on. If you already have Fuelnotch, this updates it.</p>
 
 <h2>What to press</h2>
 <ol>
 <li>Press <b>Install</b> above. If your browser says the file might be harmful, choose to download it anyway.</li>
-<li>Open the file when it has downloaded. It’s called <b>fuelnotch.apk</b>.</li>
+<li>Open the file when it has downloaded. Its name starts with <b>application</b>.</li>
 <li>If your phone says it can’t install apps from this source, press <b>Settings</b>, switch on <b>Allow from this source</b>, then go back.</li>
 <li>Press <b>Install</b>, then <b>Open</b>. If your phone offers to scan the app first, let it.</li>
 <li>Create an account. We email you a code to type in. <b>If it doesn’t arrive, look in spam.</b></li>
@@ -59,7 +59,10 @@ li::marker{color:#C6F24E;font-weight:600}
 <p>Questions? Email <a href="mailto:fuelnotch@gmail.com">fuelnotch@gmail.com</a>.</p>
 </main>
 <script>
-fetch('version.json').then(r => r.json()).then(v => { document.getElementById('version').textContent = v.version; }).catch(() => {});
+fetch('version.json').then(r => r.json()).then(v => {
+  document.getElementById('version').textContent = v.version;
+  document.getElementById('install').href = v.file;
+}).catch(() => {});
 </script>
 </body>
 </html>
